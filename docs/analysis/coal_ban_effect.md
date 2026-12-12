@@ -1,13 +1,13 @@
 # Coal ban effect – weather-normalised regression
 
-Data exported: 2026-12-11T22:14:40+00:00. Heating-season days (Oct–Mar), city mean of stations with a complete day, HAC standard errors (7 lags).
+Data exported: 2026-12-12T20:49:59+00:00. Heating-season days (Oct–Mar), city mean of stations with a complete day, HAC standard errors (7 lags).
 
 | Pollutant | Specification | Days | Naive change | Weather-adjusted change | 95 % CI | p | R² |
 |---|---|---:|---:|---:|---:|---:|---:|
-| PM10 | no trend | 1985 | -37.6 % | **-37.9 %** | -41.7 … -33.9 % | 0.000 | 0.57 |
-| PM10 | with trend | 1985 | -37.6 % | **-5.5 %** | -14.0 … +3.7 % | 0.231 | 0.62 |
-| PM2.5 | no trend | 2137 | -40.7 % | **-41.3 %** | -45.2 … -37.2 % | 0.000 | 0.56 |
-| PM2.5 | with trend | 2137 | -40.7 % | **+3.3 %** | -7.0 … +14.7 % | 0.543 | 0.62 |
+| PM10 | no trend | 1986 | -37.6 % | **-37.9 %** | -41.7 … -33.9 % | 0.000 | 0.57 |
+| PM10 | with trend | 1986 | -37.6 % | **-5.7 %** | -14.1 … +3.5 % | 0.217 | 0.62 |
+| PM2.5 | no trend | 2138 | -40.7 % | **-41.4 %** | -45.2 … -37.2 % | 0.000 | 0.56 |
+| PM2.5 | with trend | 2138 | -40.7 % | **+3.2 %** | -7.1 … +14.5 % | 0.559 | 0.62 |
 
 How to read it:
 

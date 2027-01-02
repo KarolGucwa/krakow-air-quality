@@ -1,6 +1,6 @@
 {
   "data_mode": "real",
-  "exported_at": "2027-01-01T13:44:14+00:00",
+  "exported_at": "2027-01-02T12:32:19+00:00",
   "tables": [
     "analysis__mart_coal_ban_weather_stratified.parquet",
     "analysis__mart_heating_season_summary.parquet",
